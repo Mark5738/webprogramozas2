@@ -2,6 +2,39 @@ body {
     margin: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+    background-color: beige;
+    box-sizing: border-box;
+    
+    nav {
+        ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+
+            a {
+                text-decoration: none;
+                color: black;
+            }
+            
+            a:hover {
+                text-decoration: none;
+                color: blue;
+                transition: color 1s;
+            }
+        }
+    }
+}
+
 figure {
     margin: 0;
     width: 100%;
@@ -11,5 +44,23 @@ figure {
 
     img {
         max-width: 500px;
+    }
+}
+
+main {
+    display: flex;
+    justify-content: space-evenly;
+    height: calc( 100vh - 100px );
+}
+
+#termekek {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    gap: 20px;
+    .termek{
+        img {
+            height: 400px;
+        }
     }
 }
